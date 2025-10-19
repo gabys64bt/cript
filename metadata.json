@@ -1,0 +1,5 @@
+{
+  "name": "CriptoAnálise Pro",
+  "description": "Um dashboard avançado de análise de criptomoedas que oferece dados de mercado em tempo real, indicadores personalizados, gráficos interativos de risco-retorno e insights gerados por IA com a API Gemini.",
+  "requestFramePermissions": []
+}
